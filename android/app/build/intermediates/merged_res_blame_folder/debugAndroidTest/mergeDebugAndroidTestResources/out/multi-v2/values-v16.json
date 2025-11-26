@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.foodmarket.test.app-mergeDebugAndroidTestResources-32:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Coding-guy\\.gradle\\caches\\transforms-4\\39c04c24e77f66c508cba9b41cbd89d0\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

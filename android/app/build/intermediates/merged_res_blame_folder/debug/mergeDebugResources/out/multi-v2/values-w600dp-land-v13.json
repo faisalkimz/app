@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.foodmarket.app-mergeDebugResources-68:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Coding-guy\\.gradle\\caches\\transforms-4\\5245f1f1fc1485fc8f9a0f27cd8c4123\\transformed\\material-1.11.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}
